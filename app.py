@@ -14,8 +14,7 @@ from gtts import gTTS
 import pyttsx3
 from gtts import gTTS
 from io import BytesIO
-sound_file = BytesIO()
-engine = pyttsx3.init()
+
 
 
 
@@ -45,7 +44,7 @@ def get_args():
     args = parser.parse_args()
 
     return args
-st.write("iNterpreter")
+st.write(" AI ENHANCED iNterpreter")
 def main():   
     placeholder = st.empty()
     # Argument parsing #################################################################
