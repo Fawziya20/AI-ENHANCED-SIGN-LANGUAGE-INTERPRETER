@@ -45,7 +45,7 @@ def get_args():
     args = parser.parse_args()
 
     return args
-st.write("AI-ENHANCED SIGN LANGUAGE INTERPRETER")
+st.write("iNterpreter")
 def main():   
     placeholder = st.empty()
     # Argument parsing #################################################################
