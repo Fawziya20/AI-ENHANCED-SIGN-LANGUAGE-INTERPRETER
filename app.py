@@ -4,8 +4,7 @@ import csv
 import copy
 import argparse
 
-from collections import Counter
-from collections import deque
+
 import streamlit as st
 import cv2 as cv
 import numpy as np
