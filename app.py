@@ -3,9 +3,6 @@
 import csv
 import json
 import re
-import copy
-import argparse
-import itertools
 from collections import Counter
 from collections import deque
 import streamlit as st
@@ -18,8 +15,6 @@ from gtts import gTTS
 from io import BytesIO
 sound_file = BytesIO()
 engine = pyttsx3.init()
-
-
 
 
 from utils import CvFpsCalc
