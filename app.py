@@ -19,7 +19,7 @@ engine = pyttsx3.init()
 
 from utils import CvFpsCalc
 from model import KeyPointClassifier
-from model import PointHistoryClassifier
+
 
 
 def get_args():
